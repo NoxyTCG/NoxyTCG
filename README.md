@@ -1,4 +1,4 @@
-I build what I want, with AI. Private for now.
+i build what i want, with ai. private for now.
 
 ## Monocode
 You have twelve Claude Code chats open and no idea which one was fixing what. Monocode gives you one management tab instead. Management sorts the chats into categories and answers their questions within the autonomy you set. Ideally each project has a one-sentence goal. Every project runs in an isolated VM by default.
