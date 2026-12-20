@@ -1,7 +1,7 @@
 I build what I want, with AI. Private for now.
 
 ## Monocode
-You have twelve Claude Code chats open and no idea which one was fixing what. Monocode gives you one management tab instead. Management sorts the chats into categories and answers their questions within the autonomy you set. Ideally each project has a one-sentence goal, because that goal decides what management answers. Every project runs in an isolated VM by default.
+You have twelve Claude Code chats open and no idea which one was fixing what. Monocode gives you one management tab instead. Management sorts the chats into categories and answers their questions within the autonomy you set. Ideally each project has a one-sentence goal. Every project runs in an isolated VM by default.
 
 ## Monowrite – iOS
 Select all, delete, app closed: in a normal notes app, that text is gone. Monowrite keeps every moment of your text. Jump to any point, read what changed, or make that version current. The timeline stays intact: if you go from A to AB and back to A, the AB is still there to return to.
