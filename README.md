@@ -1,4 +1,4 @@
-I decide what gets built, AI writes most of the code. Everything here is for my own use and private for now.
+I build stuff with AI, mostly for myself. Everything here is private for now.
 
 ## Monocode
 You have twelve Claude Code chats open and no idea which one was fixing what. Monocode gives you one management tab instead. Management sorts the chats into categories and answers their questions within the autonomy you set. Ideally each project has a one-sentence goal, because that goal decides what management answers. Every project runs in an isolated VM by default.
